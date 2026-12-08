@@ -4,15 +4,18 @@
 
 ## 推荐安装方式 · 交给 Agent
 
-**把项目目录或 `Gamer-Cat-Cursors-v1.0.zip` 交给 Codex、Claude Code 等能操作当前电脑的 Agent，请它安装并启用「电竞猫」。**
+**把本项目链接交给 Codex、Claude Code 或其他能操作你当前电脑的 Agent，让它自动安装并启用「电竞猫」。** Agent 可以识别系统版本，从 Releases 下载对应的安装包，并核对主题是否生效。
 
 可以直接复制下面这句话。
 
 ```text
 请帮我在这台电脑上安装并启用「电竞猫」光标。先检查系统版本，按对应平台说明安装，最后确认主题已生效。
+https://github.com/u7663394/gamer-cat-cursors
 ```
 
-[手动安装与恢复](src/README.md)
+**Recommended installation** · Give this repository URL to Codex, Claude Code, or another local agent and ask it to automatically install and apply Gamer Cat on this computer.
+
+[下载安装包](https://github.com/u7663394/gamer-cat-cursors/releases/latest) · [手动安装与恢复](src/README.md)
 
 ![电竞猫的 18 种像素动态光标](preview.gif)
 
@@ -35,4 +38,4 @@ python src/build.py
 
 ## 许可证
 
-构建器沿用 [查特猫](https://github.com/u7663394/chat-cat-cursors) 的 MIT 许可代码。许可证见 [LICENSE](LICENSE)。
+项目代码和仓库内的光标素材以 [MIT License](LICENSE) 开源。构建器沿用 [查特猫](https://github.com/u7663394/chat-cat-cursors) 的 MIT 许可代码。

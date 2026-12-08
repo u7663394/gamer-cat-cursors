@@ -2,7 +2,7 @@
 
 **推荐安装方式**
 
-把这个安装包或项目目录交给 Codex、Claude Code 等能操作当前电脑的 Agent，请它安装并启用「电竞猫」。
+把项目链接交给 Codex、Claude Code 等能操作当前电脑的 Agent，请它自动安装并启用「电竞猫」。[电竞猫项目](https://github.com/u7663394/gamer-cat-cursors)
 
 打开 `preview.html` 就能离线试玩。可以切换 32／48／64／96 px 和深浅背景，再点击试验区按钮核对点击位置。压缩包也附了 GIF 总览。
 
